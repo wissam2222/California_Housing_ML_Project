@@ -12,7 +12,7 @@ Projet réalisé en binôme : prédiction du prix médian des logements (régres
 | `01_Data_Exploration` | Analyse exploratoire | RAFIQ Wissam |
 | `02_Data_Preprocessing` | Imputation, encodage, scaling, variables dérivées |RAFIQ Wissam |
 | `03_Clustering_PCA` | PCA, K-Means, hiérarchique, DBSCAN | RAFIQ Wissam |
-| `04_Classification` | 5 classifieurs, ROC-AUC | RAFIQ Wissam |
+| `04_Classification` | 5 classifieurs, ROC-AUC | AIT EL HARCH Aya |
 | `05_Regression` | Modèles linéaires, polynomial, KNN | AIT EL HARCH Aya |
 | `06_SVM_Kernels` | SVR et SVC (linear, poly, RBF) | RAFIQ Wissam |
 | `07_Decision_Trees` | Profondeur, sur-apprentissage, importance | AIT EL HARCH Aya |
