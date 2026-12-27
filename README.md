@@ -8,17 +8,17 @@ Projet réalisé en binôme : prédiction du prix médian des logements (régres
 ## Structure
 | Fichier | Contenu | Auteur |
 |---|---|---|
-| `notebooks/utils.py` | Fonctions communes | Membre 1 |
-| `01_Data_Exploration` | Analyse exploratoire | Membre 1 |
-| `02_Data_Preprocessing` | Imputation, encodage, scaling, variables dérivées | Membre 1 |
-| `03_Clustering_PCA` | PCA, K-Means, hiérarchique, DBSCAN | Membre 1 |
-| `04_Classification` | 5 classifieurs, ROC-AUC | Membre 1 |
-| `05_Regression` | Modèles linéaires, polynomial, KNN | Membre 2 |
-| `06_SVM_Kernels` | SVR et SVC (linear, poly, RBF) | Membre 1 |
-| `07_Decision_Trees` | Profondeur, sur-apprentissage, importance | Membre 2 |
-| `08_Ensemble_Learning` | Forêts, boosting, bagging, voting, stacking | Membre 2 |
-| `09_Model_Optimization` | RandomizedSearchCV, modèle final | Membre 2 |
-| `10_MLflow_Experiments` | Suivi des expériences | Membre 2 |
+| `notebooks/utils.py` | Fonctions communes | RAFIQ Wissam |
+| `01_Data_Exploration` | Analyse exploratoire | RAFIQ Wissam |
+| `02_Data_Preprocessing` | Imputation, encodage, scaling, variables dérivées |RAFIQ Wissam |
+| `03_Clustering_PCA` | PCA, K-Means, hiérarchique, DBSCAN | RAFIQ Wissam |
+| `04_Classification` | 5 classifieurs, ROC-AUC | RAFIQ Wissam |
+| `05_Regression` | Modèles linéaires, polynomial, KNN | AIT EL HARCH Aya |
+| `06_SVM_Kernels` | SVR et SVC (linear, poly, RBF) | RAFIQ Wissam |
+| `07_Decision_Trees` | Profondeur, sur-apprentissage, importance | AIT EL HARCH Aya |
+| `08_Ensemble_Learning` | Forêts, boosting, bagging, voting, stacking | AIT EL HARCH Aya |
+| `09_Model_Optimization` | RandomizedSearchCV, modèle final | AIT EL HARCH Aya |
+| `10_MLflow_Experiments` | Suivi des expériences | AIT EL HARCH Aya |
 
 ## Résultats principaux (jeu de test, 20 %)
 | Tâche | Meilleur modèle | Score |
